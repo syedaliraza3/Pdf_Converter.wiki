@@ -28,9 +28,9 @@ To send the request to Conversion Cloud there is a separate static class named '
 
 # Display Results
 ***
-After the files are converted 'getDestinationList()' method is called. It displays the converted files on Panel B by using the following code.
+After the files are converted 'GetDestinationList()' method is called. It displays the converted files on Panel B by using the following code.
 
-    protected void getDestinationList()
+    protected void GetDestinationList()
     {
         //Getting all the file paths from input directory.
         string[] destinationFileArray = Directory.GetFiles(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"../Data/output_dir"));
